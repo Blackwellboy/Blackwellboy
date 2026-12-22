@@ -2,7 +2,7 @@
 
 # I make large AI models run fast on real hardware
 
-I work on the engines that serve open models: GPU kernels, speculative decoding, multi-node networking, memory and quantization. I test on six NVIDIA DGX Sparks and an RTX 5090, and publish the results with their settings, including the ones that lose.
+I work on the engines that serve open models: GPU kernels, speculative decoding, multi-node networking, memory and quantization. I publish the results with their settings, including the ones that lose.
 
 **[Website](https://blackwellboy.github.io)** · **[Send hardware for testing](https://blackwellboy.github.io/hardware.html)** · **[Hugging Face](https://huggingface.co/BlackwellBoy)** · **[X](https://x.com/Blackwellboy)**
 
@@ -37,4 +37,4 @@ Several builds use community fine-tunes with fewer refusals. Each repository nam
 
 ## Hardware companies
 
-I'd like to test GPUs, AI workstations, 200G networking, fast storage and cooling on large models. You get public results, a setup others can copy and a clear report of what breaks. You see the findings before they go up, and every write-up says who supplied the hardware. **[How it works](https://blackwellboy.github.io/hardware.html)**.
+I'm looking for companies to send me GPUs, AI workstations, 200G networking, fast storage and cooling to review and test on large models. You get public results, a setup others can copy and a clear report of what breaks. You see the findings before they go up, and every write-up says who sent the hardware. **[How it works](https://blackwellboy.github.io/hardware.html)**.
