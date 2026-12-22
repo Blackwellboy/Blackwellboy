@@ -1,8 +1,8 @@
 [![Blackwellboy](https://blackwellboy.github.io/blackwellboy-1400.jpg)](https://blackwellboy.github.io)
 
-# I make large AI models run fast on real hardware
+# I design and build the engine work that makes large AI models run fast
 
-I work on the engines that serve open models: GPU kernels, speculative decoding, multi-node networking, memory and quantization. I publish the results with their settings, including the ones that lose.
+GPU kernels, speculative decoding, multi-node networking, caching and quantization: I design it, build it and measure it, and my code is merged in engines other people use. I also have hands-on data-centre experience with B200 and B300 systems and NVL72 racks. I publish the results with their settings, including the ones that lose.
 
 **[Website](https://blackwellboy.github.io)** · **[Send hardware for testing](https://blackwellboy.github.io/hardware.html)** · **[Hugging Face](https://huggingface.co/BlackwellBoy)** · **[X](https://x.com/Blackwellboy)**
 
