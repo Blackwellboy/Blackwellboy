@@ -8,8 +8,8 @@ GPU kernels, speculative decoding, multi-node networking, caching and quantizati
 
 ## Highlights
 
-- **1st on the four-Spark DeepSeek-V4.1-Flash board** of [SparkModelBench](https://enntity.github.io/sparkmodelbench/), 94.9 of 100 on 22 December 2026. It was a bench build that isn't released; [conditions here](https://blackwellboy.github.io/work.html#oceans14-board).
-- **52 pull requests merged in other people's projects**, 31 of them in [janght-cuda](https://github.com/jjang-ai/janght-cuda), 7 in [ALDRISE](https://github.com/Aldrise/aldrise-qwen4-spark) and 7 in [TensorFold](https://github.com/bertholomus/TensorFold). [What they changed](https://blackwellboy.github.io/engines.html).
+- **3rd of 11 on the four-Spark DeepSeek-V4.1-Flash board** of [SparkModelBench](https://enntity.github.io/sparkmodelbench/), 94.6 of 100 on 25 December 2026, after 1st place on 22 December. It was a bench build that isn't released; [conditions here](https://blackwellboy.github.io/work.html#oceans14-board).
+- **61 pull requests merged in other people's projects** (25 December 2026), 35 of them in [janght-cuda](https://github.com/jjang-ai/janght-cuda), 7 in [ALDRISE](https://github.com/Aldrise/aldrise-qwen4-spark) and 7 in [TensorFold](https://github.com/bertholomus/TensorFold). [What they changed](https://blackwellboy.github.io/engines.html).
 - **753 tok/s writing code on one RTX 5090** with [Optimus Crime](https://github.com/Blackwellboy/qwen4-optimus-crime): one user, greedy, thinking off.
 - **[Model Serving Minefield](https://github.com/Blackwellboy/model-serving-minefield)**, a public registry of faults that make a good model look broken or a bad benchmark look good. ![GitHub stars](https://img.shields.io/github/stars/Blackwellboy/model-serving-minefield?style=social)
 
