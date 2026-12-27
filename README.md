@@ -8,8 +8,9 @@ GPU kernels, speculative decoding, multi-node networking, caching and quantizati
 
 ## Highlights
 
-- **3rd of 11 on the four-Spark DeepSeek-V4.1-Flash board** of [SparkModelBench](https://enntity.github.io/sparkmodelbench/), 94.6 of 100 on 25 December 2026, after 1st place on 22 December. It was a bench build that isn't released; [conditions here](https://blackwellboy.github.io/work.html#oceans14-board).
-- **61 pull requests merged in other people's projects** (25 December 2026), 35 of them in [janght-cuda](https://github.com/jjang-ai/janght-cuda), 7 in [ALDRISE](https://github.com/Aldrise/aldrise-qwen4-spark) and 7 in [TensorFold](https://github.com/bertholomus/TensorFold). [What they changed](https://blackwellboy.github.io/engines.html).
+- **1st of 9 on the two-Spark DeepSeek-V4.1-Flash board** of [SparkModelBench](https://enntity.github.io/sparkmodelbench/), 78.1 of 100 on 27 December 2026, with [Ocean's 12](https://github.com/Blackwellboy/dsv41-1214-oceans12-be) and its lossy speed mode on; [conditions here](https://blackwellboy.github.io/work.html#oceans12).
+- **3rd of 10 on the four-Spark board**, 94.6 of 100 on the same day, after 1st place on 22 December. It was a bench build that isn't released; [conditions here](https://blackwellboy.github.io/work.html#oceans14-board).
+- **248 pull requests merged in other people's projects** (27 December 2026), 190 of them in [janght-cuda](https://github.com/jjang-ai/janght-cuda), 31 in [jangq](https://github.com/jjang-ai/jangq), 7 in [ALDRISE](https://github.com/Aldrise/aldrise-qwen4-spark) and 7 in [TensorFold](https://github.com/bertholomus/TensorFold). [What they changed](https://blackwellboy.github.io/engines.html).
 - **753 tok/s writing code on one RTX 5090** with [Optimus Crime](https://github.com/Blackwellboy/qwen4-optimus-crime): one user, greedy, thinking off.
 - **[Model Serving Minefield](https://github.com/Blackwellboy/model-serving-minefield)**, a public registry of faults that make a good model look broken or a bad benchmark look good. ![GitHub stars](https://img.shields.io/github/stars/Blackwellboy/model-serving-minefield?style=social)
 
