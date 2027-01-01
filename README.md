@@ -2,7 +2,7 @@
 
 # Co-founder of BloodEngine. I build inference engines for large AI models.
 
-GPU kernels, quantization, speculative decoding and multi-node serving, from a single graphics card to a cluster. My background is hands-on data-centre work with B200, B300 and NVL72 systems.
+GPU kernels, quantization, speculative decoding and multi-node serving, from a single graphics card to a cluster. I have hands-on data-centre experience with B200 and B300 systems and NVL72 racks.
 
 **[Website](https://blackwellboy.github.io)** · **[BloodEngine](https://github.com/jjang-ai/bloodengine)** · **[Hugging Face](https://huggingface.co/BlackwellBoy)** · **[X](https://x.com/Blackwellboy)**
 
