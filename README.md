@@ -32,7 +32,7 @@ I also have merged work in [ALDRISE](https://github.com/Aldrise/aldrise-qwen4-sp
 | [The Italian Job](https://github.com/Blackwellboy/qwen4-the-italian-job-release) | Qwen4-35B-A3B | DGX Spark | ALDRISE V8.1 |
 | [BE two-Spark](https://github.com/Blackwellboy/qwen4-be-spark-tp2) | Qwen4-35B-A3B | 2 DGX Sparks | vLLM |
 
-Several builds use community fine-tunes with fewer refusals. Each repository names its weights, their licence and the engine's author. [Current benchmark standings](https://blackwellboy.github.io/work.html#standings).
+Several builds use community fine-tunes with fewer refusals. Each repository names its weights, their licence and the engine's author.
 
 ## Studies and tools
 
