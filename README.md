@@ -21,28 +21,34 @@ I also have merged work in [ALDRISE](https://github.com/Aldrise/aldrise-qwen4-sp
 
 ## Builds you can run
 
-| Build | Model | Hardware | Engine |
+| Build | Model | Needs | Engine |
 |---|---|---|---|
-| [Ling 3.3 Vector Zero](https://github.com/Blackwellboy/Ling-3.3-Uncensored-TP1-Vector-Zero) | Ling-3.3-flash | 1× DGX Spark | janght-cuda |
-| [Ocean's 11](https://github.com/Blackwellboy/dsv41-1214-oceans11-be) | DeepSeek-V4.1-Flash | 1× DGX Spark | janght-cuda |
-| [Ocean's 12](https://github.com/Blackwellboy/dsv41-1214-oceans12-be) | DeepSeek-V4.1-Flash | 2× DGX Spark | janght-cuda |
-| [Ocean's 14](https://github.com/Blackwellboy/dsv41-1214-oceans14-be) | DeepSeek-V4.1-Flash | 4× DGX Spark | ALDRISE DSV41 |
+| [Ling 3.3 Vector Zero](https://github.com/Blackwellboy/Ling-3.3-Uncensored-TP1-Vector-Zero) | Ling-3.3-flash | DGX Spark | janght-cuda |
+| [Ocean's 11](https://github.com/Blackwellboy/dsv41-1214-oceans11-be) | DeepSeek-V4.1-Flash | DGX Spark | janght-cuda |
+| [Ocean's 12](https://github.com/Blackwellboy/dsv41-1214-oceans12-be) | DeepSeek-V4.1-Flash | 2 DGX Sparks | janght-cuda |
+| [Ocean's 14](https://github.com/Blackwellboy/dsv41-1214-oceans14-be) | DeepSeek-V4.1-Flash | 4 DGX Sparks | ALDRISE DSV41 |
 | [Optimus Crime](https://github.com/Blackwellboy/qwen4-optimus-crime) | Qwen4-35B-A3B | RTX 5090 | qwengine |
-| [Swift Getaway](https://github.com/Blackwellboy/qwen4-swift-getaway-release) | Qwen4-35B-A3B | 1× DGX Spark | ALDRISE V8.3.2 |
-| [The Italian Job](https://github.com/Blackwellboy/qwen4-the-italian-job-release) | Qwen4-35B-A3B | 1× DGX Spark | ALDRISE V8.1 |
-| [BE two-Spark](https://github.com/Blackwellboy/qwen4-be-spark-tp2) | Qwen4-35B-A3B | 2× DGX Spark | vLLM |
+| [Swift Getaway](https://github.com/Blackwellboy/qwen4-swift-getaway-release) | Qwen4-35B-A3B | DGX Spark | ALDRISE V8.3.2 |
+| [The Italian Job](https://github.com/Blackwellboy/qwen4-the-italian-job-release) | Qwen4-35B-A3B | DGX Spark | ALDRISE V8.1 |
+| [BE two-Spark](https://github.com/Blackwellboy/qwen4-be-spark-tp2) | Qwen4-35B-A3B | 2 DGX Sparks | vLLM |
 
 Several builds use community fine-tunes with fewer refusals. Each repository names its weights, their licence and the engine's author. [Current benchmark standings](https://blackwellboy.github.io/work.html#standings).
 
 ## Studies and tools
 
-- [qwen38-27b-is-not-one-number](https://github.com/Blackwellboy/qwen38-27b-is-not-one-number): one model across engines and quants on an RTX 5090 and three Sparks
+- [qwen38-27b-is-not-one-number](https://github.com/Blackwellboy/qwen38-27b-is-not-one-number): one model across engines and quants on RTX 5090 and DGX Spark
 - [laguna-s21-lab](https://github.com/Blackwellboy/laguna-s21-lab): tuning sweep, 12-hour soak and controlled reasoning studies, with raw data
-- [MiniMax-M3 on the stock driver](https://github.com/Blackwellboy/MiniMax-M3-2x-DGX-Spark-stock-driver): a 428B model on two Sparks, and the driver trap on the way
+- [MiniMax-M3 on the stock driver](https://github.com/Blackwellboy/MiniMax-M3-2x-DGX-Spark-stock-driver): a 428B model on DGX Spark, and the driver trap on the way
 - [hermes-minefield](https://github.com/Blackwellboy/hermes-minefield): the Minefield checks inside Hermes Agent
 - [hf-vanished](https://github.com/Blackwellboy/hf-vanished): tracks models that disappear from Hugging Face
 - [little-chits](https://github.com/Blackwellboy/little-chits): a small civilisation run by any LLM you plug in
 
-## Hardware testing
+## Hardware
 
-I test GPUs, AI workstations, networking, storage and cooling on large models and publish the results with their settings. **[How it works](https://blackwellboy.github.io/hardware.html)**.
+I work with DGX Spark, RTX 5090, RTX 3090 and Apple Silicon (MLX), and B200 and B300 systems in the data centre.
+
+I also test GPUs, AI workstations, networking, storage and cooling on large models and publish the results with their settings. **[How it works](https://blackwellboy.github.io/hardware.html)**.
+
+## Support
+
+My public builds, tools and results are free. If they help you, you can support the work through **[GitHub Sponsors](https://github.com/sponsors/Blackwellboy)** or **[Buy Me a Coffee](https://buymeacoffee.com/blackwellboy)**. [What support pays for](https://blackwellboy.github.io/support.html).
